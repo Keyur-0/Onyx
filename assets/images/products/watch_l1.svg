@@ -1,0 +1,62 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 500' width='500' height='500'>
+        <defs>
+            <linearGradient id='bezelGrad_open_tourbillon' x1='0%' y1='0%' x2='100%' y2='100%'>
+                <stop offset='0%' stop-color='#C9A227'/>
+                <stop offset='50%' stop-color='#FFFFFF'/>
+                <stop offset='100%' stop-color='#C9A227'/>
+            </linearGradient>
+            <radialGradient id='dialGrad_open_tourbillon' cx='45%' cy='45%' r='55%'>
+                <stop offset='0%' stop-color='#1C1914' stop-opacity='0.95'/>
+                <stop offset='100%' stop-color='#000000'/>
+            </radialGradient>
+            <linearGradient id='strapGrad_open_tourbillon' x1='0%' y1='0%' x2='100%' y2='0%'>
+                <stop offset='0%' stop-color='#2A2015'/>
+                <stop offset='50%' stop-color='#3D3628'/>
+                <stop offset='100%' stop-color='#2A2015'/>
+            </linearGradient>
+            <filter id='dropShadow_open_tourbillon' x='-20%' y='-20%' width='140%' height='140%'>
+                <feDropShadow dx='0' dy='10' stdDeviation='14' flood-color='#000000' flood-opacity='0.25'/>
+            </filter>
+        </defs>
+
+        <!-- Subtle halo -->
+        <circle cx='250' cy='250' r='200' fill='#FFFFFF' opacity='0.06'/>
+
+        <!-- Straps (Top and Bottom) -->
+        <g filter='url(#dropShadow_open_tourbillon)'>
+            <path d='M175,50 L325,50 L315,160 L185,160 Z' fill='#2A2015' stroke='#222' stroke-width='1.5'/>
+            <path d='M185,340 L315,340 L325,450 L175,450 Z' fill='#2A2015' stroke='#222' stroke-width='1.5'/>
+            <!-- Stitching -->
+            <path d='M190,50 L198,160' stroke='#FFFFFF' stroke-width='1.5' stroke-dasharray='4,4' opacity='0.7'/>
+            <path d='M310,50 L302,160' stroke='#FFFFFF' stroke-width='1.5' stroke-dasharray='4,4' opacity='0.7'/>
+            <path d='M198,340 L190,450' stroke='#FFFFFF' stroke-width='1.5' stroke-dasharray='4,4' opacity='0.7'/>
+            <path d='M302,340 L310,450' stroke='#FFFFFF' stroke-width='1.5' stroke-dasharray='4,4' opacity='0.7'/>
+        </g>
+        <!-- Crown & Pushers -->
+        <rect x='390' y='235' width='16' height='30' rx='4' fill='url(#bezelGrad_open_tourbillon)' stroke='#111' stroke-width='1'/>
+        <rect x='385' y='185' width='12' height='18' rx='3' fill='url(#bezelGrad_open_tourbillon)' stroke='#111' stroke-width='1'/>
+        <rect x='385' y='295' width='12' height='18' rx='3' fill='url(#bezelGrad_open_tourbillon)' stroke='#111' stroke-width='1'/>
+    
+            <!-- Circular Bezel Outer & Inner -->
+            <circle cx='250' cy='250' r='145' fill='url(#bezelGrad_open_tourbillon)' filter='url(#dropShadow_open_tourbillon)' stroke='#1A1A1A' stroke-width='2'/>
+            <circle cx='250' cy='250' r='130' fill='none' stroke='#C9A227' stroke-width='8'/>
+            <circle cx='250' cy='250' r='122' fill='url(#dialGrad_open_tourbillon)' stroke='#FFFFFF' stroke-width='1.5'/>
+        
+            <!-- Skeleton / Tourbillon Mechanics -->
+            <circle cx='250' cy='250' r='110' fill='none' stroke='#FFFFFF' stroke-width='1' stroke-dasharray='2, 10'/>
+            <circle cx='250' cy='305' r='38' fill='#1F1D19' stroke='#FFFFFF' stroke-width='2'/>
+            <circle cx='250' cy='305' r='30' fill='none' stroke='#FFFFFF' stroke-width='1.5' stroke-dasharray='4,4'/>
+            <!-- Tourbillon Bridge -->
+            <path d='M225,305 L275,305 M250,280 L250,330' stroke='#FFFFFF' stroke-width='3' stroke-linecap='round'/>
+            <circle cx='250' cy='305' r='6' fill='#C9A227'/>
+            <!-- Top Subdial -->
+            <circle cx='250' cy='190' r='28' fill='#24201A' stroke='#FFFFFF' stroke-width='1'/>
+            <text x='250' y='178' font-family='"Cinzel", serif' font-size='11' font-weight='700' letter-spacing='2' fill='#FFFFFF' text-anchor='middle'>ONYX</text>
+            <text x='250' y='198' font-family='"Cinzel", serif' font-size='8' letter-spacing='1' fill='#FFFFFF' text-anchor='middle'>TOURBILLON</text>
+            <!-- Hands -->
+            <polygon points='250,246 254,160 250,152 246,160' fill='#FFFFFF' stroke='#000' stroke-width='0.5'/>
+            <polygon points='246,250 315,254 322,250 315,246' fill='#FFFFFF' opacity='0.9'/>
+            <circle cx='250' cy='250' r='6' fill='#FFFFFF' stroke='#000' stroke-width='1'/>
+        
+        <path d='M160,160 Q250,120 340,160 A122,122 0 0,0 160,160 Z' fill='#FFFFFF' opacity='0.12'/>
+    </svg>
